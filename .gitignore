@@ -10,3 +10,7 @@ documents/pdf/
 __pycache__/
 *.py[cod]
 .venv/
+
+# 로컬에만 두는 문서
+구현기록.md
+documents/docs/
