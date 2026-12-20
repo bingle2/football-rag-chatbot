@@ -61,6 +61,13 @@ def format_sources(sources):
     return ", ".join(f"{source['file']} {source['pages']}쪽" for source in sources)
 
 
+def create_client():
+    """API 키를 읽어 LLM 클라이언트를 만든다."""
+    # .env의 OPENAI_API_KEY를 읽는다. 컴퓨터에 같은 이름의 환경 변수가 있어도 .env를 우선한다.
+    load_dotenv(Path(__file__).resolve().parent / ".env", override=True)
+    return OpenAI(base_url=BASE_URL, timeout=60)
+
+
 def build_messages(question, docs):
     """검색된 청크를 질문과 함께 LLM에 보낼 메시지로 만든다."""
     context = "\n\n".join(f"[문서 ID: {doc['id']}]\n{doc['text']}" for doc in docs)
@@ -91,10 +98,8 @@ def main():
     if not question:
         sys.exit('사용법: python rag.py "질문"')
 
-    # .env의 OPENAI_API_KEY를 읽는다. 컴퓨터에 같은 이름의 환경 변수가 있어도 .env를 우선한다.
-    load_dotenv(Path(__file__).resolve().parent / ".env", override=True)
     docs = retrieve(question, load_collection(), Embedder())
-    answer, used_docs = generate(question, docs, OpenAI(base_url=BASE_URL))
+    answer, used_docs = generate(question, docs, create_client())
 
     print(f"질문: {question}")
     print("\n[검색 결과]")

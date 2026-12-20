@@ -5,13 +5,9 @@
 질문 수만큼 API를 호출한다.
 """
 import sys
-from pathlib import Path
-
-from dotenv import load_dotenv
-from openai import OpenAI
 
 from embedder import Embedder
-from rag import BASE_URL, TOP_K, generate, load_collection, retrieve
+from rag import TOP_K, create_client, generate, load_collection, retrieve
 
 QUESTIONS = {
     "일반 질문": [
@@ -50,8 +46,7 @@ QUESTIONS = {
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     k = int(sys.argv[1]) if len(sys.argv) > 1 else TOP_K
-    load_dotenv(Path(__file__).resolve().parent / ".env", override=True)
-    collection, embedder, client = load_collection(), Embedder(), OpenAI(base_url=BASE_URL)
+    collection, embedder, client = load_collection(), Embedder(), create_client()
 
     for group, questions in QUESTIONS.items():
         print(f"\n===== {group} (k={k}) =====")
