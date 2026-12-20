@@ -1,0 +1,50 @@
+# 03. 포지션
+
+## 03-001 골키퍼
+@scope 일반 개념 및 IFAB 2025/26
+@source Soccer-Positional-Formation-Guide.pdf | 1
+@source 25_26_laws_of_the_game_01.pdf | 44, 95
+
+골키퍼(Goalkeeper)는 자기 팀 골문을 지키는 최후방 수비 역할을 맡는다. IFAB 2025/26 경기규칙에 따라 각 팀은 경기장 안에 골키퍼 한 명을 둔다.
+골키퍼는 자기 페널티 에어리어 안에서 상대의 슈팅을 손과 팔로 잡거나 쳐낼 수 있다. 이 구역을 벗어나면 필드 플레이어와 같은 핸드볼 규칙을 적용받는다.
+
+
+## 03-002 센터백
+@scope 일반 개념
+@source Soccer-Positional-Formation-Guide.pdf | 1
+
+센터백(Center Back)은 골키퍼 앞의 수비진 가운데에서 뛰는 중앙 수비수다. 보통 두 명 또는 세 명이 중앙에 배치된다. 경기장 좌우 가장자리를 맡는 측면 수비수와 활동 위치가 다르다.
+
+
+## 03-003 풀백과 윙백
+@scope 일반 개념
+@source Soccer-Positional-Formation-Guide.pdf | 1
+@source Enhanced Football Intelligence EN.pdf | 10
+
+풀백(Full Back)은 수비진의 왼쪽과 오른쪽에서 뛰는 측면 수비수다. 측면 수비수가 더 높은 위치, 즉 상대 골문에 더 가까운 곳까지 올라가 공격에 적극적으로 가담하는 역할을 윙백(Wing Back)이라고 한다.
+일반적인 풀백도 자기 팀이 공을 소유하면 측면을 따라 전진할 수 있다. 한 장면에서의 위치만으로 두 역할을 구별하기는 어렵다.
+
+
+## 03-004 미드필더
+@scope 일반 개념
+@source Soccer-Positional-Formation-Guide.pdf | 2
+
+미드필더(Midfielder)는 수비진과 최전방 공격수 사이에서 뛰며 공격 전개를 돕고 수비에도 가담한다. 미드필더들이 이루는 중원에는 중앙에서 뛰는 선수와 좌우 측면에서 뛰는 선수가 있다.
+포메이션에 따라 인원이 달라지며 보통 세 명, 네 명 또는 다섯 명으로 구성된다.
+
+
+## 03-005 스트라이커와 공격수
+@scope 일반 개념
+@source Soccer-Positional-Formation-Guide.pdf | 2-3
+
+공격수(Forward)는 팀에서 상대 골문에 가장 가까운 쪽에 배치되는 선수다. 스트라이커(Striker)는 주로 최전방 중앙에서 뛰는 공격수다. 두 명의 스트라이커가 중앙에 함께 서는 배치도 있다.
+공격수는 직접 득점하거나 슈팅 기회를 만드는 패스와 득점을 돕는 패스를 한다. 전방에서 공을 지켜 동료가 공격에 가담할 시간을 버는 역할도 맡는다.
+
+
+## 03-006 윙어와 중앙 공격수
+@scope 일반 개념
+@source Soccer-Positional-Formation-Guide.pdf | 3
+@source Enhanced Football Intelligence EN.pdf | 10
+
+윙어(Winger)는 공격진의 왼쪽이나 오른쪽에 배치되는 측면 공격수다. 공격수 세 명을 두는 대형에서는 좌우 윙어 사이에 중앙 공격수 한 명을 두기도 한다.
+실제 경기에서 윙어가 항상 측면에 머무는 것은 아니다. 팀이 공을 소유할 때 풀백이 측면으로 높이 올라오면 윙어는 중앙 쪽으로 좁혀 들어갈 수 있다.

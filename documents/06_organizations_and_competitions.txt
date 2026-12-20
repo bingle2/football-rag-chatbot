@@ -1,0 +1,79 @@
+# 06. 축구 조직 및 대회
+
+## 06-001 FIFA와 IFAB
+@scope 기구 일반
+@source 25_26_laws_of_the_game_01.pdf | 151
+
+국제축구연맹(FIFA)은 전 세계 축구를 관리하는 기구다. 세계 공통의 경기규칙을 담당하는 기구는 국제축구평의회(IFAB)다.
+IFAB는 FIFA와 영국의 네 축구협회로 구성된다. 경기규칙 변경은 원칙적으로 매년 2월 또는 3월에 열리는 IFAB 연차 총회에서 승인한다. FIFA는 IFAB의 구성원으로 이 과정에 참여한다.
+
+
+## 06-002 대륙축구연맹과 국가별 축구협회
+@scope 기구 일반
+@source 25_26_laws_of_the_game_01.pdf | 151
+@source 2026-concacaf-regulations-governing-international-matches-15.pdf | 3
+
+국가별 축구협회는 해당 국가나 지역의 축구를 관리한다. 대륙축구연맹은 같은 대륙이나 이에 준하는 지역의 축구협회들이 모여 해당 지역의 축구를 담당하는 기구다.
+FIFA가 인정하는 여섯 대륙축구연맹은 아시아의 AFC, 아프리카의 CAF, 북중미·카리브해의 CONCACAF, 남미의 CONMEBOL, 오세아니아의 OFC, 유럽의 UEFA다.
+
+
+## 06-003 클럽팀과 국가대표팀
+@scope 기구 및 팀 개념
+@source 2026-concacaf-regulations-governing-international-matches-15.pdf | 3
+@source k3k4_rule_2025_02.pdf | 4
+@source AFC-Asian-Cup-2023™-Competition-Regulations.pdf | 15-17
+
+클럽팀(Club Team)은 축구협회에 직간접적으로 소속된 개별 구단을 대표한다. 국가대표팀(Representative Team)은 해당 국가나 지역의 축구협회를 대표한다.
+예를 들어 K3·K4리그에 출전하는 팀은 각 구단의 클럽팀이고, AFC 아시안컵에 출전하는 팀은 각 참가 회원협회의 대표팀이다. 두 팀 유형을 구분하는 기준은 팀이 누구를 대표하는지다.
+
+
+## 06-004 국제경기와 A매치
+@scope Concacaf 2026 정의
+@source 2026-concacaf-regulations-governing-international-matches-15.pdf | 3-4
+
+Concacaf 2026 국제경기 규정에서 국제경기(International Match)는 서로 다른 축구협회에 소속된 두 팀의 경기 또는 규정상 임시로 구성된 선발팀(Scratch Team)이 참가하는 경기다. 같은 협회 소속 팀끼리 제3국에서 경기하는 경우도 승인 절차에서는 국제경기로 본다.
+A매치(International A Match)는 양쪽 축구협회가 모두 최상위 대표팀인 A대표팀을 출전시키는 경기다. 서로 다른 나라의 클럽팀 간 경기도 국제경기가 될 수 있지만 A매치에는 해당하지 않는다.
+
+
+## 06-005 유럽 5대 리그
+@scope UEFA 보고서 2022/23
+@source ecfl_bm_report_2022_low_resolution_.pdf | 13-15
+
+UEFA의 2022/23 시즌 보고서에서 유럽 5대 리그(Big5)는 다음 다섯 나라의 남자 최상위 국내 리그를 묶어 부르는 말이다.
+- 잉글랜드의 프리미어리그(Premier League)
+- 스페인의 라리가(La Liga)
+- 독일의 분데스리가(Bundesliga)
+- 이탈리아의 세리에 A(Serie A)
+- 프랑스의 리그 1(Ligue 1)
+각 리그는 해당 국가에서 따로 운영된다.
+
+
+## 06-006 국내 리그와 컵대회의 차이
+@scope 유럽 대회 사례
+@source ecfl_bm_report_2022_low_resolution_.pdf | 14, 17-18
+
+유럽의 한 클럽은 같은 시즌에 국내 리그와 별도로 열리는 컵대회에도 참가할 수 있다. 대회별로 출전 자격과 우승자를 정하는 방식이 다르다.
+- 국내 리그는 여러 팀이 정해진 횟수만큼 맞붙고 승점 등을 기준으로 순위를 정한다.
+- 국내 컵대회는 단판이나 두 경기로 다음 단계 진출 팀을 가리는 방식 등이 있다. 일부는 조별리그를 먼저 치른다.
+- 리그컵은 일부 국가에서 국내 컵대회 외에 추가로 개최하는 컵대회다.
+- 슈퍼컵은 리그와 컵대회 성적 등을 바탕으로 참가 팀을 정한다. UEFA 보고서에 소개된 스페인 사례에서는 두 대회의 우승 팀과 준우승 팀이 참가했다.
+
+
+## 06-007 UEFA의 주요 남자 클럽 대회
+@scope 2021/22 사례 및 2024/25 개편 발표
+@source uefadirect198e_-q2_2022.pdf | 13-18
+@source ecfl_bm_report_2022_low_resolution_.pdf | 107
+
+유럽축구연맹(UEFA)의 남자 클럽 대회인 챔피언스리그, 유로파리그, 콘퍼런스리그는 각각 참가 팀과 우승 팀을 따로 정한다. 2021/22 시즌의 대회 명칭과 우승 팀은 다음과 같다.
+- UEFA 챔피언스리그(UEFA Champions League)는 레알 마드리드가 우승했다.
+- UEFA 유로파리그(UEFA Europa League)는 아인트라흐트 프랑크푸르트가 우승했다.
+- 당시 명칭이 UEFA 유로파 콘퍼런스리그(UEFA Europa Conference League)였던 대회는 로마가 초대 우승 팀이었다.
+UEFA가 2022년에 발표한 2024/25 개편안에서는 세 대회 모두 리그 페이즈에 36팀씩 참가하며, 팀별 경기 수는 챔피언스리그와 유로파리그가 8경기, 콘퍼런스리그가 6경기다.
+
+
+## 06-008 AFC 아시안컵
+@scope 아시안컵 2023
+@source AFC-Asian-Cup-2023™-Competition-Regulations.pdf | 7-17
+
+AFC 아시안컵(AFC Asian Cup)은 아시아축구연맹(AFC)이 주관하는 국가대표팀 대회다. AFC 회원협회를 대표하는 팀들이 참가하며, 각 구단이 참가하는 클럽 대회와 구별된다.
+2023 대회 규정에 따르면 아시안컵은 4년마다 열리며 본선 출전 팀을 가리는 예선과 본선으로 구성된다.

@@ -1,0 +1,12 @@
+# 비밀키
+.env
+.env.*
+.streamlit/secrets.toml
+
+# 원천 PDF (용량과 저작권)
+documents/pdf/
+
+# 파이썬
+__pycache__/
+*.py[cod]
+.venv/
